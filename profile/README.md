@@ -53,3 +53,18 @@ stamp (bootstrap / retrofit)
 - **Agent-first, human-readable**: Structured JSON over stdio MCP for agents; crisp Markdown tables on the CLI for humans.
 - **Zero-ceremony adoption**: Invoked passively inside active coding sessions rather than requiring a separate orchestration layer.
 - **Safe by default**: Non-destructive file writes, zero-leak env auditing, and local release tagging that never pushes without you.
+
+---
+
+## One-Command Setup
+
+Wire all 7 MCP servers (+ skills for Antigravity) into **Antigravity**, **Claude Code**, or **Cursor**:
+
+```bash
+# Using local built clones in your workspace:
+curl -fsSL https://raw.githubusercontent.com/portside-tools/.github/main/scripts/install.mjs -o portside-install.mjs
+node portside-install.mjs --client antigravity --workspace /path/to/dev
+
+# Or configure via npx (@saksia/*):
+node portside-install.mjs --client claude --npx
+```

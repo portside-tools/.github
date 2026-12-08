@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="256" height="256" shape-rendering="crispEdges" role="img" aria-label="portside-tools pixel port beacon icon">
+  <!-- Deep navy background tile -->
+  <rect x="0" y="0" width="16" height="16" fill="#0B1220"/>
+
+  <!-- Subtle port-side (left) red beacon beam glow -->
+  <rect x="1" y="5" width="2" height="4" fill="#881337" opacity="0.45"/>
+  <rect x="3" y="5" width="2" height="4" fill="#BE123C" opacity="0.65"/>
+  <rect x="2" y="6" width="3" height="2" fill="#E11D48" opacity="0.75"/>
+
+  <!-- Lantern roof / finial -->
+  <rect x="7" y="1" width="2" height="1" fill="#94A3B8"/>
+  <rect x="6" y="2" width="4" height="1" fill="#CBD5E1"/>
+  <rect x="5" y="3" width="6" height="1" fill="#E2E8F0"/>
+  <rect x="4" y="4" width="8" height="1" fill="#94A3B8"/>
+
+  <!-- Lantern glass housing with glowing port-red beacon -->
+  <rect x="5" y="5" width="1" height="4" fill="#CBD5E1"/>
+  <rect x="6" y="5" width="4" height="4" fill="#F43F5E"/>
+  <rect x="6" y="6" width="2" height="2" fill="#FDA4AF"/>
+  <rect x="10" y="5" width="1" height="4" fill="#94A3B8"/>
+
+  <!-- Gallery deck / parapet -->
+  <rect x="4" y="9" width="8" height="1" fill="#E2E8F0"/>
+  <rect x="5" y="10" width="6" height="1" fill="#94A3B8"/>
+
+  <!-- Beacon tower / bollard base -->
+  <rect x="6" y="11" width="2" height="2" fill="#E2E8F0"/>
+  <rect x="8" y="11" width="2" height="2" fill="#94A3B8"/>
+  <rect x="5" y="13" width="3" height="1" fill="#E2E8F0"/>
+  <rect x="8" y="13" width="3" height="1" fill="#94A3B8"/>
+
+  <!-- Harbor waterline / pier base -->
+  <rect x="3" y="14" width="10" height="1" fill="#38BDF8"/>
+  <rect x="4" y="15" width="8" height="1" fill="#0284C7"/>
+</svg>

@@ -58,13 +58,13 @@ stamp (bootstrap / retrofit)
 
 ## One-Command Setup
 
-Wire all 7 MCP servers (+ skills for Antigravity) into **Antigravity**, **Claude Code**, or **Cursor**:
+Wire the **5 core MCP servers** (`anchor`, `pgcheck`, `proof`, `envguard`, `relay`) + all 7 skills into **Antigravity**, **Claude Code**, or **Cursor** (pass `--profile full` to also register `shipgate` and `stamp` as MCP servers):
 
 ```bash
-# Using local built clones in your workspace:
+# Default core profile (5 MCP servers + 7 skills; shipgate & stamp stay CLI-only):
 curl -fsSL https://raw.githubusercontent.com/portside-tools/.github/main/scripts/install.mjs -o portside-install.mjs
 node portside-install.mjs --client antigravity --workspace /path/to/dev
 
-# Or configure via npx (@saksia/*):
-node portside-install.mjs --client claude --npx
+# Or configure all 7 MCP servers via npx (@saksia/*):
+node portside-install.mjs --client claude --profile full --npx
 ```
